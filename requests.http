@@ -1,0 +1,25 @@
+### Create a new post
+POST http://localhost:8080/posts
+Content-Type: application/json
+
+{
+  "title": "My first blog",
+  "content": "I am learning Spring Boot by building a real project!"
+}
+### Get all posts
+GET http://localhost:8080/posts
+
+### Get post by ID
+GET http://localhost:8080/posts/999
+
+### Update post
+PUT http://localhost:8080/posts/1
+Content-Type: application/json
+
+{
+  "title": "My updated blog",
+  "content": "I have updated my first Spring Boot project!"
+}
+
+### Delete post
+DELETE http://localhost:8080/posts/1
